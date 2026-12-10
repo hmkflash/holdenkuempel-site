@@ -1,0 +1,18 @@
+body {
+    background-color: #fdf4ed;
+}
+
+.borderedCard {
+    padding: 4px;
+    border: 2px solid #2958a3;
+    margin: 1px;
+}
+
+.gridParent {
+    display: flex;
+    grid-template-columns: repeat(12, 1fr);
+}
+
+.middleCard {
+    grid-column: 4 / 10;
+}
